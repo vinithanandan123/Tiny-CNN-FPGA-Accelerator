@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 07:29:37 UTC 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Wed Dec 16 12:57:09 2026
+# Process ID         : 217437
+# Current directory  : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/synth_1
+# Command line       : vivado -log tiny_cnn_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source tiny_cnn_top.tcl
+# Log file           : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/synth_1/tiny_cnn_top.vds
+# Journal file       : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/synth_1/vivado.jou
+# Running On         : Vinith
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13450HX
+# CPU Frequency      : 2611.198 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 16
+# Host memory        : 15121 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 19415 MB
+# Available Virtual  : 10286 MB
+#-----------------------------------------------------------
+source tiny_cnn_top.tcl -notrace

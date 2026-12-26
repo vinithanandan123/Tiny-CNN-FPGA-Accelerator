@@ -1,0 +1,313 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 15-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 07:29:37 UTC 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Wed Dec 16 13:02:44 2026
+# Process ID         : 218588
+# Current directory  : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/impl_1
+# Command line       : vivado -log tiny_cnn_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source tiny_cnn_top.tcl -notrace
+# Log file           : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/impl_1/tiny_cnn_top.vdi
+# Journal file       : /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/impl_1/vivado.jou
+# Running On         : Vinith
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13450HX
+# CPU Frequency      : 2611.198 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 16
+# Host memory        : 15121 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 19415 MB
+# Available Virtual  : 10316 MB
+#-----------------------------------------------------------
+source tiny_cnn_top.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {Route 35-13}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {Route 35-13}  -suppress '. The existing rule will be replaced.
+Command: link_design -top tiny_cnn_top -part xc7z020clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2049.395 ; gain = 32.016 ; free physical = 1401 ; free virtual = 9134
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:2]
+CRITICAL WARNING: [Vivado 12-4739] rdi::create_clock:No valid object(s) found for '-objects [get_ports clk]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:2]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'rst_n'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+WARNING: [Vivado 12-584] No ports matched 'start'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+WARNING: [Vivado 12-584] No ports matched 'pixel_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+WARNING: [Vivado 12-584] No ports matched 'pixel_in[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+set_input_delay: Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2605.738 ; gain = 434.336 ; free physical = 858 ; free virtual = 8585
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-objects [get_ports {rst_n start pixel_valid {pixel_in[*]}}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:5]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'rst_n'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+WARNING: [Vivado 12-584] No ports matched 'start'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+WARNING: [Vivado 12-584] No ports matched 'pixel_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+WARNING: [Vivado 12-584] No ports matched 'pixel_in[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-objects [get_ports {rst_n start pixel_valid {pixel_in[*]}}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:6]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'pixel_ready'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+WARNING: [Vivado 12-584] No ports matched 'busy'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+WARNING: [Vivado 12-584] No ports matched 'done'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+WARNING: [Vivado 12-584] No ports matched 'predicted_digit[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+WARNING: [Vivado 12-584] No ports matched 'prediction_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-objects [get_ports {pixel_ready busy done {predicted_digit[*]} prediction_valid}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:7]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'pixel_ready'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+WARNING: [Vivado 12-584] No ports matched 'busy'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+WARNING: [Vivado 12-584] No ports matched 'done'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+WARNING: [Vivado 12-584] No ports matched 'predicted_digit[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+WARNING: [Vivado 12-584] No ports matched 'prediction_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-objects [get_ports {pixel_ready busy done {predicted_digit[*]} prediction_valid}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:8]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'clk'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:10]
+CRITICAL WARNING: [Vivado 12-4739] rdi::create_clock:No valid object(s) found for '-objects [get_ports clk]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:10]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'start'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:11]
+WARNING: [Vivado 12-584] No ports matched 'pixel_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:11]
+WARNING: [Vivado 12-584] No ports matched 'pixel_in[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:11]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-objects [get_ports {start pixel_valid {pixel_in[*]}}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:11]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'start'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:12]
+WARNING: [Vivado 12-584] No ports matched 'pixel_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:12]
+WARNING: [Vivado 12-584] No ports matched 'pixel_in[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:12]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-objects [get_ports {start pixel_valid {pixel_in[*]}}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:12]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'pixel_ready'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'busy'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'done'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'predicted_digit[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'prediction_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-objects [get_ports {pixel_ready busy done {predicted_digit[*]} prediction_valid}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:13]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'pixel_ready'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+WARNING: [Vivado 12-584] No ports matched 'busy'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+WARNING: [Vivado 12-584] No ports matched 'done'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+WARNING: [Vivado 12-584] No ports matched 'predicted_digit[*]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+WARNING: [Vivado 12-584] No ports matched 'prediction_valid'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+WARNING: [Vivado 12-646] clock 'sys_clk' not found. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-objects [get_ports {pixel_ready busy done {predicted_digit[*]} prediction_valid}]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:14]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'rst_n'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:15]
+CRITICAL WARNING: [Vivado 12-4739] set_false_path:No valid object(s) found for '-from [get_ports rst_n]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:15]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-584] No ports matched 'clk'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:16]
+CRITICAL WARNING: [Vivado 12-4739] rdi::create_clock:No valid object(s) found for '-objects [get_ports clk]'. [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc:16]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/vinith/fpga_projects/tiny_cnn_accelerator/constraints/tiny_cnn_xc7z020.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2605.738 ; gain = 0.000 ; free physical = 856 ; free virtual = 8585
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+6 Infos, 48 Warnings, 12 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 2605.773 ; gain = 1122.621 ; free physical = 855 ; free virtual = 8585
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00.33 ; elapsed = 00:00:00.35 . Memory (MB): peak = 2605.773 ; gain = 0.000 ; free physical = 847 ; free virtual = 8577
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2617.645 ; gain = 11.871 ; free physical = 847 ; free virtual = 8577
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Phase 1 Initialization | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Phase 2 Timer Update And Timing Data Collection | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-2388] Pulled 0 LUTs into 0 LUT6CYs.
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Retarget | Checksum: ff35c2d1
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Constant propagation | Checksum: ff35c2d1
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Phase 5 Sweep | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3031.535 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Sweep | Checksum: ff35c2d1
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+BUFG optimization | Checksum: ff35c2d1
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+Shift Register Optimization | Checksum: ff35c2d1
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+Post Processing Netlist | Checksum: ff35c2d1
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.551 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Phase 9.2 Verifying Netlist Connectivity | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+Phase 9 Finalization | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               0  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3063.551 ; gain = 32.016 ; free physical = 423 ; free virtual = 8155
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3063.551 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: ff35c2d1
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.551 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.551 ; gain = 0.000 ; free physical = 423 ; free virtual = 8155
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Vivado_Tcl 4-2630] Total FeatureStore Runtime for Opt Design | CPU = 0.010 sec, Elapsed = 0.000 sec
+28 Infos, 48 Warnings, 12 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+INFO: [Vivado 12-24828] Executing command : report_drc -file tiny_cnn_top_drc_opted.rpt -pb tiny_cnn_top_drc_opted.pb -rpx tiny_cnn_top_drc_opted.rpx
+Command: report_drc -file tiny_cnn_top_drc_opted.rpt -pb tiny_cnn_top_drc_opted.pb -rpx tiny_cnn_top_drc_opted.rpx
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/vinith/Xilinx/2026.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Drc_Interp 2-168] The results of DRC are in file /home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/impl_1/tiny_cnn_top_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+INFO: [Common 17-1381] The checkpoint '/home/vinith/fpga_projects/tiny_cnn_accelerator/tiny_cnn_accelerator.runs/impl_1/tiny_cnn_top_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z020'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 8 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.586 ; gain = 0.000 ; free physical = 403 ; free virtual = 8135
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 15f972f0
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.586 ; gain = 0.000 ; free physical = 403 ; free virtual = 8135
+Phase 1 Placer Initialization | Checksum: 15f972f0
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3063.586 ; gain = 0.000 ; free physical = 403 ; free virtual = 8137
+ERROR: [Place 30-494] The design is empty
+Resolution: Check if opt_design has removed all the leaf cells of your design.  Check whether you have instantiated and connected all of the top level ports.
+Ending Placer Task | Checksum: 15f972f0
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3063.586 ; gain = 0.000 ; free physical = 403 ; free virtual = 8137
+44 Infos, 48 Warnings, 12 Critical Warnings and 2 Errors encountered.
+place_design failed
+ERROR: [Common 17-69] Command failed: Placer could not place all instances
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 13:03:18 2026...
