@@ -1,0 +1,6 @@
+==================================================
+RTL 50-IMAGE MNIST VERIFICATION:
+  Correct  : 50 / 50 (100.00%)
+  Cycles   : 27511 per image (0.275 ms @ 100 MHz)
+==================================================
+tb/system/tb_tiny_cnn_50.sv:98: $finish called at 13756546000 (1ps)

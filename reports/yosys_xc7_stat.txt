@@ -1,0 +1,284 @@
+
+13. Printing statistics.
+
+=== $paramod$01ee6d13109b6a7aa35050ebae3389a29d234ecb\maxpool2x2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      381 wires
+      626 wire bits
+       19 public wires
+      218 public wire bits
+       11 ports
+      154 port bits
+      194 cells
+       15   CARRY4
+        1   DSP48E1
+       90   FDCE
+        3   INV
+       12   LUT2
+        2   LUT3
+       28   LUT4
+       11   LUT5
+       32   LUT6
+
+=== $paramod$1db776130d2eb8bd8be91027b553b0663165f0a2\maxpool2x2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      479 wires
+      925 wire bits
+       27 public wires
+      410 public wire bits
+       11 ports
+      282 port bits
+      314 cells
+       20   CARRY4
+        1   DSP48E1
+      154   FDCE
+        3   INV
+        7   LUT2
+        2   LUT3
+       52   LUT4
+       11   LUT5
+       64   LUT6
+
+=== $paramod\argmax\NUM_CLASSES=s32'00000000000000000000000000001010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      713 wires
+     1820 wire bits
+        4 public wires
+      388 public wire bits
+        3 ports
+      356 port bits
+      557 cells
+       27   CARRY4
+       10   LUT2
+      271   LUT3
+       58   LUT4
+      148   LUT5
+       43   LUT6
+
+=== $paramod\mac_array\NUM_LANES=s32'00000000000000000000000000001000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       41 wires
+     1036 wire bits
+       41 public wires
+     1036 public wire bits
+        9 ports
+      524 port bits
+        8 submodules
+        8   mac_lane
+
+=== $paramod\mac_array\NUM_LANES=s32'00000000000000000000000000001010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       49 wires
+     1294 wire bits
+       49 public wires
+     1294 public wire bits
+        9 ports
+      654 port bits
+       10 submodules
+       10   mac_lane
+
+=== conv1_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      308 wires
+     1012 wire bits
+       16 public wires
+      618 public wire bits
+       11 ports
+       98 port bits
+      256 cells
+       21   CARRY4
+       92   FDCE
+        5   INV
+       46   LUT2
+       31   LUT3
+       42   LUT4
+       13   LUT5
+        6   LUT6
+        9 submodules
+        1   $paramod\mac_array\NUM_LANES=s32'00000000000000000000000000001000
+        8   requantize
+
+=== conv2_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      658 wires
+     1781 wire bits
+       15 public wires
+      672 public wire bits
+       11 ports
+      216 port bits
+      786 cells
+       25   CARRY4
+      224   FDCE
+        8   INV
+       37   LUT2
+       74   LUT3
+       33   LUT4
+      116   LUT5
+      203   LUT6
+       60   MUXF7
+        6   MUXF8
+        9 submodules
+        1   $paramod\mac_array\NUM_LANES=s32'00000000000000000000000000001000
+        8   requantize
+
+=== dense_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2240 wires
+     7671 wire bits
+       14 public wires
+      988 public wire bits
+        9 ports
+      462 port bits
+     3387 cells
+      102   CARRY4
+      345   FDCE
+      119   INV
+      196   LUT2
+      230   LUT3
+     1039   LUT4
+      899   LUT5
+      455   LUT6
+        2   MUXF7
+        2 submodules
+        1   $paramod\argmax\NUM_CLASSES=s32'00000000000000000000000000001010
+        1   $paramod\mac_array\NUM_LANES=s32'00000000000000000000000000001010
+
+=== mac_lane ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      278 wires
+      378 wire bits
+       10 public wires
+       78 public wire bits
+        9 ports
+       69 port bits
+      108 cells
+        8   CARRY4
+        1   DSP48E1
+       33   FDCE
+        1   INV
+       32   LUT2
+       32   LUT4
+        1   LUT6
+
+=== requantize ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      706 wires
+     1205 wire bits
+        6 public wires
+       94 public wire bits
+        6 ports
+       94 port bits
+      332 cells
+       29   CARRY4
+        2   DSP48E1
+        4   INV
+       87   LUT2
+       74   LUT3
+       16   LUT4
+       85   LUT5
+       35   LUT6
+
+=== tiny_cnn_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1343 wires
+     4035 wire bits
+       43 public wires
+      825 public wire bits
+       10 ports
+       20 port bits
+     1106 cells
+        1   BUFG
+       12   CARRY4
+        1   DSP48E1
+       24   FDCE
+       12   IBUF
+        2   INV
+       37   LUT2
+      142   LUT3
+       18   LUT4
+      227   LUT5
+      167   LUT6
+        8   OBUF
+       22   RAM32M
+      433   RAM64M
+        5 submodules
+        1   $paramod$01ee6d13109b6a7aa35050ebae3389a29d234ecb\maxpool2x2
+        1   $paramod$1db776130d2eb8bd8be91027b553b0663165f0a2\maxpool2x2
+        1   conv1_engine
+        1   conv2_engine
+        1   dense_engine
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+    14720 tiny_cnn_top
+      194 $paramod$01ee6d13109b6a7aa35050ebae3389a29d234ecb\maxpool2x2
+      314 $paramod$1db776130d2eb8bd8be91027b553b0663165f0a2\maxpool2x2
+      256 conv1_engine
+      108     mac_lane
+      332   requantize
+      786 conv2_engine
+      108     mac_lane
+      332   requantize
+     3387 dense_engine
+      557   $paramod\argmax\NUM_CLASSES=s32'00000000000000000000000000001010
+      108     mac_lane
+
+        +----------Count including submodules.
+        | 
+    24777 wires
+    50344 wire bits
+      625 public wires
+    11017 public wire bits
+      423 ports
+     6588 port bits
+        - memories
+        - memory bits
+        - processes
+    14720 cells
+        1   BUFG
+      894   CARRY4
+       61   DSP48E1
+     1787   FDCE
+       12   IBUF
+      230   INV
+     2569   LUT2
+     1936   LUT3
+     2358   LUT4
+     2785   LUT5
+     1556   LUT6
+       62   MUXF7
+        6   MUXF8
+        8   OBUF
+       22   RAM32M
+      433   RAM64M
+        5 submodules
+        1   $paramod$01ee6d13109b6a7aa35050ebae3389a29d234ecb\maxpool2x2
+        1   $paramod$1db776130d2eb8bd8be91027b553b0663165f0a2\maxpool2x2
+        1   conv1_engine
+        1   conv2_engine
+        1   dense_engine
+

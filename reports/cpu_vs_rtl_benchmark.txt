@@ -1,0 +1,6 @@
+==================================================
+CPU FP32 Accuracy (50 images) : 50/50 (100.00%)
+CPU Single-Image Latency      : 0.1868 ms (5353.3 FPS)
+RTL Hardware Latency @ 100MHz : 0.2751 ms (3634.9 FPS)
+Hardware Speedup vs CPU       : 0.68x
+==================================================
