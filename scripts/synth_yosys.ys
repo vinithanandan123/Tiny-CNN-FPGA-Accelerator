@@ -1,0 +1,23 @@
+# Read SystemVerilog RTL
+read_verilog -sv rtl/common/mac_lane.sv
+read_verilog -sv rtl/common/mac_array.sv
+read_verilog -sv rtl/common/relu.sv
+read_verilog -sv rtl/common/requantize.sv
+read_verilog -sv rtl/conv/conv1_engine.sv
+read_verilog -sv rtl/pooling/maxpool2x2.sv
+read_verilog -sv rtl/conv/conv2_engine.sv
+read_verilog -sv rtl/dense/argmax.sv
+read_verilog -sv rtl/dense/dense_engine.sv
+read_verilog -sv rtl/top/tiny_cnn_top.sv
+
+# Check hierarchy
+hierarchy -check -top tiny_cnn_top
+
+# Synthesize for Xilinx 7-Series (Artix-7 / Zynq-7020)
+synth_xilinx -family xc7 -top tiny_cnn_top
+
+# Report resource utilization
+tee -o reports/yosys_xc7_stat.txt stat
+
+# Write synthesized gate-level netlist
+write_verilog -noattr results/tiny_cnn_top_synth_xc7.v
